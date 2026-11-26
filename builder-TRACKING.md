@@ -16,7 +16,7 @@
 
 - URL: https://github.com/jinan86/printer-apology
 - Branch: main
-- Commit hash: (filled below after push)
+- Commit hash: ba050db2f96852db36b1a827e0c0dceaf7a7f80d
 - License: MIT (LICENSE file + SPDX line)
 - README carries all three make.fun badges for this slug.
 - Repo About: homepage https://make.fun, topic `makefun` (set via gh CLI).
